@@ -7,7 +7,7 @@ export const Navbar = () => {
   return (
     <header className="bg-white border-b shadow-sm">
       <div className="container mx-auto flex justify-between items-center py-4">
-        <div className="text-xl font-bold">9stack</div>
+        <div className="text-xl font-bold text-black">9stack</div>
         <nav className="space-x-4">
           <Link href="/" className="text-gray-700">Home</Link>
           <Link href="/services" className="text-gray-700">Services</Link>

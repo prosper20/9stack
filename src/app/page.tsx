@@ -11,7 +11,7 @@ import { ServicesSection } from "@/components/ServicesSection";
 export default function HomePage() {
   return (
     <>
-      <Hero title="We Build Smart, Fast, and Scalable Web Solutions" image="/images/home-hero.jpg" align="center" />
+      <Hero title="We Build Smart, Fast, and Scalable Web Solutions" align="center" />
       <PortfolioSection />
       <Testimonials />
       <ServicesSection />

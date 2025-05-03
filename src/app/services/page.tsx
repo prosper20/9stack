@@ -9,7 +9,7 @@ import { ServiceDetails } from "@/components/ServiceDetails";
 export default function ServicesPage() {
   return (
     <>
-      <Hero title="Our Services" image="/images/services-hero.jpg" align="left" />
+      <Hero title="Our Services" align="left" />
       <ServiceDetails />
       <HowWeWork />
       <Testimonials />

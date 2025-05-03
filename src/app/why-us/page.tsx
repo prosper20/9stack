@@ -7,7 +7,7 @@ import { ReasonsSection } from "@/components/ReasonsSection";
 export default function WhyUsPage() {
   return (
     <>
-      <Hero title="Why Choose 9stack?" image="/images/whyus-hero.jpg" align="center" />
+      <Hero title="Why Choose 9stack?" align="center" />
       <ReasonsSection />
       <Mission />
       <ContactForm />
