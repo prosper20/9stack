@@ -87,3 +87,15 @@ const ProjectDetailPage = async ({ params }: PageProps) => {
 };
 
 export default ProjectDetailPage;
+
+// theme: {
+//   extend: {
+//     colors: {
+//       zinc: {
+//         800: '#1f1f1f',
+//         700: '#2b2b2b',
+//         200: '#e5e5e5',
+//       },
+//     },
+//   },
+// }
