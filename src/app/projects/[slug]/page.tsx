@@ -35,7 +35,7 @@ const ProjectDetailPage = async ({ params }: PageProps) => {
   if (!project) return notFound();
 
   return (
-    <div className="max-w-5xl mx-auto md:pt-12">
+    <div className="max-w-5xl mx-auto md:pt-12 bg-[#0b0c0d]">
       {/* Image */}
       <div className="w-full relative aspect-[4/3] md:aspect-[16/7] mb-8 overflow-hidden">
         <Image
