@@ -5,7 +5,7 @@ import { FaInstagram, FaLinkedin, FaFacebook, FaTwitter } from 'react-icons/fa'
 // components/Footer.tsx
 export const Footer = () => {
   return (
-    <footer className=" text-white py-8">
+    <footer className=" text-white">
       <ContactForm />
       <div className=" mx-auto text-center !px-[5%] bg-[#111111]">
         <div className="w-full h-[1px] lg:bg-gray-600 !mb-[40px]"/>

@@ -10,7 +10,6 @@ export default function WhyUsPage() {
       <Hero title="Why Choose 9stack?" align="center" />
       <ReasonsSection />
       <Mission />
-      <ContactForm />
     </>
   )
 }

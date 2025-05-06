@@ -38,7 +38,7 @@ export const Testimonials = () => {
   const slide = Object.fromEntries(Object.entries(testimonials))
 
   return (
-    <section className="mx-auto !-z-50 py-12 md:!mt-[-140px] !mt-[-220px] !h-auto bg-white w-full">
+    <section className="mx-auto !-z-50 py-12 !mt-[-220px] !h-auto bg-white w-full">
       <div className="w-fit !mx-auto flex items-center flex-col !pt-[270px] !p-11 bg-no-repeat" style={{backgroundImage: "url('/quotation.svg')", backgroundPosition: "0% 270px", backgroundSize: '30%'}}>
         <div className="flex w-fit items-center !mb-[30px]">
         <h2 className="text-2xl text-[#000000] font-semibold z-50 ">What Our Customers Say</h2>

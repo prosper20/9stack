@@ -14,7 +14,6 @@ export default function ServicesPage() {
       <HowWeWork />
       <Testimonials />
       <CallToAction />
-      <ContactForm />
     </>
   )
 }
