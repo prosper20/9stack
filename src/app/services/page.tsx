@@ -1,5 +1,4 @@
 import { CallToAction } from "@/components/CallToAction";
-import { ContactForm } from "@/components/ContactForm";
 import { Testimonials } from "@/components/CustomerTestimonials";
 import { Hero } from "@/components/Hero";
 import { HowWeWork } from "@/components/HowWeWork";
@@ -14,7 +13,6 @@ export default function ServicesPage() {
       <HowWeWork />
       <Testimonials />
       <CallToAction />
-      <ContactForm />
     </>
   )
 }
