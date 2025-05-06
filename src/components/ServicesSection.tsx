@@ -12,7 +12,7 @@ const items: Item[] = [
   {
     id: 1,
     name: "Web Development & Design",
-    image: "/Web Development & Design Icon.svg",
+    image: "/Web Development and Design Icon.svg",
     details: "Anything from a simple portfolio website to a fintech platform, you name it, we’ve done it. It’s not about how difficult it is to build, rather about the value created. We love working on products that tell stories and make a difference. If that requires hardcore software engineering, great. If an intuitive user experience is key, even better.",
   },
   {

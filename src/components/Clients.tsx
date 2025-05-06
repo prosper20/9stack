@@ -65,7 +65,7 @@ const clientsHardcoded: Clients[] = [
   },
   {
     id:"9",
-    name: "Zübling Strabag", 
+    name: "Zubling Strabag", 
     logo: "/Zübling Strabag Logo.svg",
     linkAddress: "#"
   },
