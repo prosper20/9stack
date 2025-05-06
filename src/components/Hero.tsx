@@ -1,4 +1,6 @@
 
+import Image from 'next/image'
+
 type HeroProps = {
   title: string
   align?: 'left' | 'center' | 'right'
@@ -6,14 +8,11 @@ type HeroProps = {
 
 export const Hero = ({ title, align = 'center' }: HeroProps) => {
   const baseStyle = {
-    backgroundColor: '#0b0c0d',
     color: 'white',
-    padding: '6rem 1.5rem',
+    margin: '10rem 1.5rem 2rem 1.5rem',
     overflow: 'hidden',
-    minHeight: '75vh',
-    display: 'flex',
-    alignItems: 'center',
-    clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)',
+    height: '60vh',
+   
     ...(title === 'Our Services' && {
       backgroundImage: `url(/images/services-hero.png)`,
       backgroundSize: 'cover',
@@ -22,10 +21,25 @@ export const Hero = ({ title, align = 'center' }: HeroProps) => {
   }
 
   return (
-    <section style={baseStyle}>
-      <div className={`container mx-auto text-${align}`}>
-        <h1 className="text-4xl font-bold">{title}</h1>
+    <section className="relative w-[96] h-[73vh] overflow-hidden" style={baseStyle} >
+       {/* Fixed Background */}
+      <div className="fixed top-[130px] left-[4.5%] !right-[4%] w-[90%] h-[73vh] -z-10">
+        <Image
+          src="/1ada531f4c90297912f5edc095b96bf1aba1b3e2.png" // or the other image
+          alt="Background"
+          priority
+          fill
+        />
+      </div>
+      {/* Scrollable Content */}
+      <div className={`relative z-10 flex items-center w-[100%] justify-${align} !bg-transparent h-full !px-[7%]`}>
+        <h1 className={`text-[7vw] font-bold text-white leading-[117%] transition-opacity duration-300 !mt-[40px] !bg-transparent`}>
+          {title}
+          <span className="text-[16px] rounded-full !px-[14px] !py-[6px] !ml-[5px] bg-blue-500" />
+        </h1>
       </div>
     </section>
   )
 }
+
+

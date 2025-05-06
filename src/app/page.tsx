@@ -5,20 +5,20 @@ import { Hero } from "@/components/Hero";
 import { Mission } from "@/components/Mission";
 import { PortfolioSection } from "@/components/PortfolioSection";
 import { PracticeProjects } from "@/components/PracticeProjects";
+import { SelfTestimonialCard } from "@/components/SelfTestimonialCard";
 import { ServicesSection } from "@/components/ServicesSection";
 
 
 export default function HomePage() {
   return (
     <>
-      <Hero title="We Build Smart, Fast, and Scalable Web Solutions" align="center" />
+      <Hero title="We design and build outstanding websites and apps" align="left" />
       <PortfolioSection />
       <Testimonials />
       <ServicesSection />
-      <PracticeProjects />
+      <SelfTestimonialCard />
       <Mission />
       <Clients />
-      <ContactForm />
     </>
   )
 }
