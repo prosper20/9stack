@@ -1,7 +1,7 @@
 // app/projects/[slug]/page.tsx
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { projects } from '@/lib/data';
+import { projects } from '@/lib/data/projects';
 
 interface PageProps {
   params: Promise<{ slug: string }>;

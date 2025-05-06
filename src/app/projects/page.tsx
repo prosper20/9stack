@@ -5,7 +5,7 @@ import { ProjectsGrid } from "@/components/ProjectsGrid";
 export default function ProjectsPage() {
   return (
     <>
-      <Hero title="Our Real Projects" align="left" />
+      <Hero title="Our works" align="left" />
       <ProjectsGrid />
     </>
   )

@@ -12,10 +12,11 @@ export const Navbar = () => {
         <Link className="z-50" href="/"><div className="text-xl font-bold text-white">9stack</div></Link>
         <nav className="flex !z-[115] gap-11  text-[14px] items-center">
          
+          <Link href="/" className="font-bold">Home</Link>
           <Link href="/services" className="font-bold">Services</Link>
           <Link href="/why-us" className="font-bold">Why Us</Link>
-          <Link href="/team" className="font-bold">Team</Link>
-          <Link href="/jobs" className="font-bold">Jobs<span className="rounded-[9999px] !px-[8px] !py-[3px] !ml-[5px] bg-blue-500 ">2</span></Link>
+          <Link href="/projects" className="font-bold">Projects</Link>
+          <Link href="/blog" className="font-bold">blogs<span className="rounded-[9999px] !px-[8px] !py-[3px] !ml-[5px] bg-blue-500 ">2</span></Link>
           <Cta1 link={"#contact"} text={"Lets Talk"} className={"!px-3 !py-2 "}></Cta1>
         </nav>
       </div>

@@ -11,21 +11,21 @@ interface Item {
 const items: Item[] = [
   {
     id: 1,
-    name: "Web Development & Design",
+    name: "Website Development",
     image: "/Web Development and Design Icon.svg",
-    details: "Anything from a simple portfolio website to a fintech platform, you name it, we’ve done it. It’s not about how difficult it is to build, rather about the value created. We love working on products that tell stories and make a difference. If that requires hardcore software engineering, great. If an intuitive user experience is key, even better.",
+    details: "We build high-performance, modern websites tailored for premium brands, institutions, and businesses. Whether it’s a corporate homepage, hospitality platform, or investor portal, we combine elegant visuals with clean code to deliver digital experiences that inspire confidence and drive engagement.",
   },
   {
     id: 2,
-    name: "App Engineering",
-    image: "/App Engineering Icon.svg",
-    details: "We love mobile. Whether native iOS, Android, or a mobile app built on web technologies, we’ve been building mobile applications before Steve Jobs came up with the iPhone. Well, not quite, but almost. That’s why we claim to be the best mobile agency in Vienna.",
+    name: "Website Design & Redesign",
+    image: "/ux_ui_design_icon.svg fill.svg",
+    details: "Your website should reflect the quality of your brand. We design and redesign sites with a focus on visual clarity, user behavior, and emotional impact. Every detail, from layout to typography, is optimized to create seamless user journeys that feel as luxurious as your brand.",
   },
   {
     id: 3,
-    name: "Teams-as-a-Service",
-    image: "/ux_ui_design_icon.svg fill.svg",
-    details: "Custom recruiting for lasting success: we tailor every step of the hiring process to fit your needs. From the initial screening to final placement, we ensure candidates not only meet technical requirements but also share your company’s values and culture. Leveraging a global talent network, we expedite the hiring process, reducing time-to-hire significantly.",
+    name: "SEO Optimization",
+    image: "/App Engineering Icon.svg",
+    details: "A beautiful website means nothing if no one sees it. We optimize your site from the inside out, improving structure, speed, mobile performance, and keyword visibility. Our SEO and traffic strategies ensure your website doesn’t just rank, it reaches the right audience and converts.",
   },
 ];
 
