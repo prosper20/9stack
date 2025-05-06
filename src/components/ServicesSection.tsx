@@ -53,7 +53,7 @@ export const ServicesSection = () => {
         </div>
         }
         return <div className="flex gap-6 !mb-[108px] xl:w-[79%] !z-50 !items-start" key={item.id}>
-          <Image width={80} height={80} src={item.image} alt={""}/>
+          <Image width={80} height={80} src={item.image} alt={""} priority />
           <div className="xl:w-[75%]">
             <h1 className="text-[38px] text-black font-bold !mb-2 ">{item.name}<span className=" !text-[6px] !px-[3px] bg-blue-500 !ml-[1px] !mt-[64px] rounded-full"></span></h1>
             <p className="text-[17px] text-gray-600 leading-[28px]">{item.details}</p>
