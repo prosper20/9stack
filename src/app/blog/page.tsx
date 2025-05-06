@@ -1,8 +1,9 @@
 import { Hero } from "@/components/Hero";
 import { BlogsPage } from "@/components/BlogsPage";
-import { blogs } from "@/lib/data/blogs";
+import { getMediumPosts } from '@/lib/data/medium';
 
-export default function BlogPage() {
+export default async function BlogPage() {
+     const blogs = await getMediumPosts();
   return (
     <>
       <Hero title="Behind the Code" align="left" />
