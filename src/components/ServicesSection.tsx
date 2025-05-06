@@ -42,7 +42,6 @@ export const ServicesSection = () => {
       {/* Cards or icons of services */}
       <div className="flex flex-col relative xl:items-end !mt-[-30px]">
       {items.map((item, index) => {
-        let Icon = item.image
         if(index % 2 !== 0){
           return <div className="flex gap-4 xl:!ml-[40px] !mb-[108px] xl:w-[72%] !z-50 items-start" key={item.id}>
             <OurServicesCircle className={"w-[550px] h-[550px] !-z-50 xl:flex hidden absolute top-[200px] !mr-[60%] translate-x-[-65%] translate-y-[-30%]"} />

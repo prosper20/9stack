@@ -1,6 +1,6 @@
 // components/ContactForm.tsx
 import Image from 'next/image'
-import { Cta1, Cta2 } from './CallToAction'
+import { Cta2 } from './CallToAction'
 
 export const ContactForm = () => {
   // form logic, state, submission handler

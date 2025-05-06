@@ -1,5 +1,5 @@
 import InfoCard from "./InfoCard"
-import { Star, Repeat, ArrowUpRight, Share2Icon } from "lucide-react"
+import { Star, Repeat, Share2Icon } from "lucide-react"
 
 
 

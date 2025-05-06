@@ -1,4 +1,4 @@
-import { LucideProps, MarsStroke } from 'lucide-react'
+import { LucideProps } from 'lucide-react'
 
 interface Props{
     Icon: React.FC<LucideProps>
@@ -13,7 +13,6 @@ interface Props{
 }
 
 const InfoCard: React.FC<Props> = ({Icon, details, heading, rating, className, stroke, fill, spanText, ratingClass}) => {
-    const me = Icon;
     return <div className={`xl:!px-[70px] xl:!py-[40px] !p-[30px] w-full  xl:w-[320px] flex flex-col xl:gap-3 justify-self-center ${ratingClass} ${className}`}>
           <Icon size={65} fill={fill} stroke={stroke} strokeWidth={1} />
           <p className={`lg:text-[120px] text-[55px] font-extrabold `}>{rating}<span className="lg:text-[60px] text-[30px]">{spanText}</span></p>
