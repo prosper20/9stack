@@ -32,7 +32,7 @@ export const Hero = ({ title, align = 'center' }: HeroProps) => {
         />
       </div>
       {/* Scrollable Content */}
-      <div className={`relative z-10 flex items-center w-[100%] justify-${align} !bg-transparent h-full !px-[7%]`}>
+      <div className={`relative !z-40 flex items-center w-[100%] justify-${align} !bg-transparent h-full !px-[7%]`}>
         <h1 className={`text-[7vw] font-bold text-white leading-[117%] transition-opacity duration-300 !mt-[40px] !bg-transparent`}>
           {title}
           <span className="text-[16px] rounded-full !px-[14px] !py-[6px] !ml-[5px] bg-blue-500" />
