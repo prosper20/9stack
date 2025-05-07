@@ -88,7 +88,7 @@ export const Clients: React.FC<Props> = ({clients = clientsHardcoded}) => {
         {clients.map(client => {
           return <li key={client.id}>
             <Link className="flex justify-center" href={client.linkAddress}>
-              <Image src={client.logo} alt={""} loading="lazy" width={160} height={160} className="!w-auto !h-auto" />
+              <Image src={client.logo} alt={""} width={160} height={160} className="!w-auto !h-auto" />
             </Link>
           </li>
         })}
