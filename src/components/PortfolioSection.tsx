@@ -36,7 +36,7 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
                 </div>
                 <Link href={`/projects/${first.slug}`}>
                 <div className='relative w-fit group'>
-                  <Image src={first.image} alt={`${first.slug} screenshot`} width={700} height={400} priority className="!h-auto !w-auto" />
+                  <Image src={first.image} alt={`${first.slug} screenshot`} width={700} height={400} priority className="!h-auto" />
                   <div className="group-hover:bg-black/40 transition-all duration-300 absolute inset-0 z-[!50] flex justify-center items-center">
                     <h1 className="opacity-0 scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100 text-4xl w-[50px] h-[50px] flex justify-center items-center text-center rounded-full bg-blue-500">
                       +
@@ -78,7 +78,7 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
                   <p className="text-lg font-medium">{first.slug}</p>
                 </div>
                 <Link href={`/projects/${first.slug}`}>
-                <div className='relative md:w-[45%] group'>
+                <div className='relative md:w-[48%] group'>
                   <Image src={first.image} alt={`${first.slug} screenshot`} width={800} height={500} priority className="!h-auto" />
                   <div className="group-hover:bg-black/40 transition-all duration-300 absolute inset-0 !z-[50] flex justify-center items-center">
                     <h1 className="opacity-0 scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100 text-4xl w-[50px] h-[50px] flex justify-center items-center text-center rounded-full bg-blue-500">
