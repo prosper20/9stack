@@ -15,7 +15,7 @@ export default function HomePage() {
       <Testimonials />
       <ServicesSection />
       <SelfTestimonialCard />
-      <Mission />
+      <Mission isHomePage className="!px-[5%]" />
       <Clients />
     </>
   )

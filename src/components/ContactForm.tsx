@@ -1,12 +1,16 @@
+"use client"
 // components/ContactForm.tsx
 import Image from 'next/image'
 import { Cta2 } from './CallToAction'
+import { usePathname } from 'next/navigation'
 
 export const ContactForm = () => {
   // form logic, state, submission handler
+  const path = usePathname()
+  const isHomePage = path === "/"
 
   return (
-    <section className="bg-[#111111] mx-auto lg:!pt-24 lg:!pb-30 !pb-14 !px-[8%]">
+    <section className={`bg-[#111111] mx-auto ${isHomePage ? "" : "!pt-20"} lg:!pt-24 lg:!pb-30 !pb-14 !px-[8%]`}>
       <div className='lg:md:flex gap-4'>
       <h1 className="lg:hidden font-bold text-[26px] !mb-[25px]">Got a project you need help with<span className="text-blue-500">?</span></h1>
         <div className='hidden lg:flex relative !w-[1600px] md:min-w-[350px] !h-[350px] justify-center'>
@@ -25,7 +29,7 @@ export const ContactForm = () => {
         className={'!py-2 !px-3'} 
         textSize='!text-[14px]'/>
       </form>
-      <div className='flex justify-around gap-3 lg:flex-col xl:flex-row  items-center !mt-16'>
+      <div className='flex align justify-around gap-3 lg:flex-col xl:flex-row  items-center !mt-16'>
         <div className='flex flex-col md:flex-row justify-center items-center md:gap-5'>
           <h1>Prefer e-mail?</h1>
           <p className='border-b-3 border-b-blue-500'>hello@9stack.com</p>

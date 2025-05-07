@@ -19,12 +19,13 @@ interface Cta1Props{
   text: string;
   className?: string;
   textSize?: string;
+  light?: boolean;
 }
 
-export const Cta1: React.FC<Cta1Props> = ({link, text, className, textSize})  => {
+export const Cta1: React.FC<Cta1Props> = ({link, text, className, textSize, light})  => {
   return  <Link href={link}>
   <button className={`group rounded-4xl cursor-pointer hover:bg-blue-500 transition-colors  bg-transparent border border-blue-500 ${className}`}>
-    <div className=" flex items-center font-bold justify-between gap-2">
+    <div className={` flex items-center ${light ? "font-normal" : "font-bold"} justify-between gap-2`}>
     <p className={`${textSize}`}>{text}</p>
     <ArrowLongRightIcon width={25} className="group-hover:text-white transition-colors text-blue-500 " />
     </div>
