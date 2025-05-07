@@ -39,7 +39,7 @@ export const Testimonials = () => {
 
   return (
     <section className="mx-auto !-z-50 lg:!pb-12 !pt-12 !mt-[-220px] !h-auto bg-white w-full">
-      <div className="w-fit !mx-auto flex items-center flex-col !pt-[240px] xl:!pt-[270px] !pb-11 !px-4 sm:!px-11 bg-no-repeat" style={{backgroundImage: "url('/quotation.svg')", backgroundPosition: "0% 270px", backgroundSize: '30%'}}>
+      <div className="w-fit !mx-auto flex items-center flex-col !pt-[200px] xl:!pt-[270px] !pb-11 !px-4 sm:!px-11 bg-no-repeat" style={{backgroundImage: "url('/quotation.svg')", backgroundPosition: "0% 270px", backgroundSize: '30%'}}>
         <div className="flex w-fit items-center !mb-2 lg:!mb-[30px]">
         <h2 className="text-[20px] text-center md:text-left sm:text-2xl text-[#000000] font-semibold z-50 ">What Our Customers Say<span className="rounded-full !text-[5px] !bg-blue-500 !h-[1px] !px-[3px] !mt-3"></span></h2>
         
