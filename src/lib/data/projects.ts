@@ -1,7 +1,7 @@
 export const projects = [
   {
     slug: 'olclare',
-    image: '/images/olclare4.png',
+    image: '/images/olclare5.png',
     logo: '/logos/olclare-logo2.png',
     tags: ['UI/UX Design', 'Website Development'],
     description: `Ol'clare is a premium real estate company focused on delivering modern living spaces with a touch of elegance. As part of their digital transformation, they partnered with 9stack to reimagine their online presence and create a high-performance, content-driven website.`,
