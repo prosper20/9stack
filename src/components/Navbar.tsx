@@ -1,16 +1,18 @@
 import Link from "next/link"
 import { Cta1 } from "./CallToAction";
+import { Menu } from "lucide-react";
 
 
 // components/Navbar.tsx
 export const Navbar = () => {
   
   return (
-<header className="mx-auto w-full h-[134px] fixed top-0 left-0 bg-background/10 before:absolute before:inset-0 before:bg-gradient-to-b before:from-black/90 before:to-transparent before:content-[''] place-content-center !z-[9999]">
-<div style={{backgroundColor: 'rgba(0,0,0,0.01)'}}></div>
-      <div className=" w-[100%] flex !px-[5%] h-[47px] justify-between items-center py-4">
+<header className="mx-auto w-full md:h-[134px] !py-3 md:!py-0  fixed top-0 left-0 bg-background/10 before:absolute before:inset-0 before:bg-gradient-to-b before:from-black/90 before:to-transparent before:content-[''] place-content-center !z-[9999]">
+<div className="!z-[9999]" style={{backgroundColor: 'rgba(0,0,0,0.01)'}}></div>
+      <div className=" w-[100%] flex !px-[5%] md:h-[47px] justify-between items-center py-4 !z-[9999]">
         <Link className="z-50" href="/"><div className="text-xl font-bold text-white">9stack</div></Link>
-        <nav className="flex !z-[115] gap-11  text-[14px] items-center">
+        <Menu className="!cursor-pointer md:hidden !z-[50]"/>
+        <nav className="hidden md:flex !z-[115] gap-11  text-[14px] items-center">
          
           <Link href="/" className="font-bold">Home</Link>
           <Link href="/services" className="font-bold">Services</Link>

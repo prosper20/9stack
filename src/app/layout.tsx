@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Footer } from "@/components/Footer";
@@ -15,6 +15,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+}
+
 export const metadata: Metadata = {
   title: {
     default: '9stack | Software Development Agency',
@@ -22,6 +27,7 @@ export const metadata: Metadata = {
   },
   description:
     'We build elegant, high-performance websites for premium brands and discerning clients. At 9stack, we blend innovation, design, and precision to deliver a digital experience worthy of distinction.',
+   
   metadataBase: new URL('https://9stack.co'),
 
   openGraph: {

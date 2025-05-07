@@ -31,13 +31,13 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
             rows.push([
               <div key={first.slug} className="w-full h-auto flex flex-col justify-start gap-4 !mt-11">
                 <div className="flex items-center gap-3">
-                  <Image src={first.logo} alt={`${first.slug} logo`} width={37} height={37} />
+                  <Image src={first.logo} alt={`${first.slug} logo`} width={37} height={37}/>
                   <p className="text-lg font-medium">{first.slug}</p>
                 </div>
                 <Link href={`/projects/${first.slug}`}>
                 <div className='relative w-fit group'>
-                  <Image src={first.image} alt={`${first.slug} screenshot`} width={700} height={400} className="!h-auto !w-auto" />
-                  <div className="group-hover:bg-black/40 transition-all duration-300 absolute inset-0 z-[9999] flex justify-center items-center">
+                  <Image src={first.image} alt={`${first.slug} screenshot`} width={700} height={400} priority className="!h-auto !w-auto" />
+                  <div className="group-hover:bg-black/40 transition-all duration-300 absolute inset-0 z-[!50] flex justify-center items-center">
                     <h1 className="opacity-0 scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100 text-4xl w-[50px] h-[50px] flex justify-center items-center text-center rounded-full bg-blue-500">
                       +
                     </h1>
@@ -51,13 +51,13 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
 
               <div key={second.slug} className="w-full flex flex-col justify-end gap-4">
                 <div className="flex items-center gap-3">
-                  <Image src={second.logo} alt={`${second.slug} logo`} width={37} height={37} />
+                  <Image src={second.logo} alt={`${second.slug} logo`} width={37} height={37}/>
                   <p className="text-lg font-medium">{second.slug}</p>
                 </div>
                 <Link href={`/projects/${second.slug}`}>
                 <div className='relative w-fit group'>
-                  <Image src={second.image} alt={`${second.slug} screenshot`} width={800} height={500} className="!h-auto !w-auto" />
-                  <div className="group-hover:bg-black/40 transition-all duration-300 absolute inset-0 z-[9999] flex justify-center items-center">
+                  <Image src={second.image} alt={`${second.slug} screenshot`} width={800} height={500} priority className="!h-auto !w-auto" />
+                  <div className="group-hover:bg-black/40 transition-all duration-300 absolute inset-0 !z-[50] flex justify-center items-center">
                     <h1 className="opacity-0 scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100 text-4xl w-[50px] h-[50px] flex justify-center items-center text-center rounded-full bg-blue-500">
                       +
                     </h1>
@@ -74,12 +74,12 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
             rows.push([
               <div key={first.slug} className="w-full md:w-full flex flex-col gap-4">
                 <div className="flex items-center gap-3">
-                  <Image src={first.logo} alt={`${first.slug} logo`} width={37} height={37} />
+                  <Image src={first.logo} alt={`${first.slug} logo`} width={37} height={37}/>
                   <p className="text-lg font-medium">{first.slug}</p>
                 </div>
                 <Link href={`/projects/${first.slug}`}>
                 <div className='relative md:w-[45%] group'>
-                  <Image src={first.image} alt={`${first.slug} screenshot`} width={800} height={500} className="!h-auto" />
+                  <Image src={first.image} alt={`${first.slug} screenshot`} width={800} height={500} priority className="!h-auto" />
                   <div className="group-hover:bg-black/40 transition-all duration-300 absolute inset-0 !z-[50] flex justify-center items-center">
                     <h1 className="opacity-0 scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100 text-4xl w-[50px] h-[50px] flex justify-center items-center text-center rounded-full bg-blue-500">
                       +

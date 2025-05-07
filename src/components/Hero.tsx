@@ -13,7 +13,6 @@ export const Hero = ({ title, align = 'center', type = 'other', date, readTime}:
   const baseStyle = {
     color: 'white',
     margin: '10rem 1.5rem 2rem 1.5rem',
-    height: '60vh',
    
     ...(title === 'Our Services' && {
       backgroundImage: `url(/images/services-hero.png)`,
@@ -23,7 +22,7 @@ export const Hero = ({ title, align = 'center', type = 'other', date, readTime}:
   }
 
   return (
-    <section className="relative h-[73vh] " style={baseStyle} >
+    <section className="relative !h-[60vh]" style={baseStyle}>
        {/* Fixed Background */}
       <div className="fixed top-[130px] left-[4.5%] !right-[4%] w-[90%] h-[73vh] -z-10">
         <Image
@@ -37,7 +36,7 @@ export const Hero = ({ title, align = 'center', type = 'other', date, readTime}:
       <div className={`relative !z-40 flex ${type === 'blog' ? `flex-col items-${align} justify-center w-[80%]` : `flex-row items-center justify-${align} w-[100%]`} !bg-transparent h-full !px-[7%]`}>
         <h1 className={`${type === 'blog' ? 'text-[4vw]' : 'text-[7vw]'} font-bold text-white leading-[117%] !z-40 transition-opacity duration-300 !mt-[40px] !bg-transparent`}>
           {title}
-          <span className="text-[16px] rounded-full !px-[14px] !py-[6px] !ml-[5px] bg-blue-500" />
+          <span className="text-[2px] sm:text-[7px] lg:text-[16px] rounded-full !px-[7px] lg:!px-[14px] sm:!px-[9px] !py-[6px] !ml-[5px] bg-blue-500"></span>
         </h1>
         {type === 'blog' && date && readTime && (
           <p className="text-muted-foreground text-sm mt-4">
