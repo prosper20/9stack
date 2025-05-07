@@ -21,7 +21,7 @@ interface Props{
 
 export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}) => {
   return (
-    <section className="bg-transparent !px-[5%] py-20 text-white space-y-20">
+    <section className="bg-transparent !px-[5%] !pb-0 sm:!pb-6 lg:!pb-20 !pt-20 text-white space-y-20">
       {projectsCompleted.reduce((rows: JSX.Element[][], _, i) => {
         if (i % 2 === 0) {
           const first = projects[i]

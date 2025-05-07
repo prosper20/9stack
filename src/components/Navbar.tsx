@@ -11,7 +11,7 @@ export const Navbar = () => {
 <div className="!z-[9999]" style={{backgroundColor: 'rgba(0,0,0,0.01)'}}></div>
       <div className=" w-[100%] flex !px-[5%] md:h-[47px] justify-between items-center py-4 !z-[9999]">
         <Link className="z-50" href="/"><div className="text-xl font-bold text-white">9stack</div></Link>
-        <Menu className="!cursor-pointer md:hidden !z-[50]"/>
+        <Menu className="!cursor-pointer md:hidden !z-[9999]"/>
         <nav className="hidden md:flex !z-[115] gap-11  text-[14px] items-center">
          
           <Link href="/" className="font-bold">Home</Link>
