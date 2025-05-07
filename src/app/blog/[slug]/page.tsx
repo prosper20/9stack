@@ -54,11 +54,7 @@ const estimateReadTime = () => {
   return (
     <>
     <Hero title={post.title} align="left" type="blog" date={formattedDate} readTime={estimateReadTime()} />
-    <article className="max-w-3xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-bold mb-4">{post.title}</h1>
-      <p className="text-muted-foreground text-sm mb-10">
-        {new Date(post.pubDate).toLocaleDateString()} • {post.author}
-      </p>
+    <article className="max-w-3xl mx-auto px-4 pb-16">
       <div className="prose prose-invert max-w-none">{parse(post.content)}</div>
     </article>
     </>
