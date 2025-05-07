@@ -48,16 +48,16 @@ export const ServicesSection = () => {
             <Image width={80} height={80} src={item.image} alt={""} priority className="md:flex hidden"/>
             <Image width={45} height={45} src={item.image} alt={""} priority className="md:hidden !mt-4"/>
             <div className="w-[100%]">
-            <h1 className="text-[20px] md:text-[38px] text-black font-bold !mb-2">{item.name}<span className=" !text-[6px] !px-[3.5px] sm:!px-[3px] bg-blue-500 !ml-[2px] sm:!ml-[1px] !mt-[64px] rounded-full"></span></h1>
+            <h1 className="text-[20px] md:text-[38px] text-black font-bold !mb-2">{item.name}<span className="!text-[5.3px] lg:!text-[5px] !px-[3.5px] sm:!px-[3px] bg-blue-500 !ml-[2px] sm:!ml-[1px] !mt-[64px] rounded-full"></span></h1>
             <p className="text-[16px] md:text-[17px] text-justify md:text-left text-gray-600 leading-[28px]">{item.details}</p>
           </div>
         </div>
         }
-        return <div className="flex gap-2 md:gap-6 !mb-[40px] xl:!mb-[108px] xl:w-[79%] !z-50 !items-start" key={item.id}>
+        return <div className="flex gap-2 md:gap-6 !mb-[40px] xl:!mb-[108px] xl:w-[79%] !z-[51] !items-start" key={item.id}>
           <Image width={80} height={80} src={item.image} alt={""} priority className="md:flex hidden"/>
           <Image width={45} height={45} src={item.image} alt={""} priority className="md:hidden !mt-4"/>
           <div className="xl:w-[75%]">
-            <h1 className="text-[20px] md:text-[38px] text-black font-bold !mb-2 ">{item.name}<span className=" !text-[6px] !px-[3.5px] sm:!px-[3px] bg-blue-500 !ml-[2px] sm:!ml-[1px] !mt-[64px] rounded-full"></span></h1>
+            <h1 className="text-[20px] md:text-[38px] text-black font-bold !mb-2 ">{item.name}<span className="!text-[5.3px] lg:!text-[5px] !px-[3.5px] sm:!px-[3px] bg-blue-500 !ml-[2px] sm:!ml-[1px] !mt-[64px] rounded-full"></span></h1>
             <p className="text-[16px] md:text-[17px] text-justify md:text-left text-gray-600 leading-[28px]">{item.details}</p>
           </div>
         </div>
