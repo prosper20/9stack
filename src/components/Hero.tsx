@@ -13,7 +13,6 @@ export const Hero = ({ title, align = 'center', type = 'other', date, readTime}:
   const baseStyle = {
     color: 'white',
     margin: '10rem 1.5rem 2rem 1.5rem',
-    height: '60vh',
    
     ...(title === 'Our Services' && {
       backgroundImage: `url(/images/services-hero.png)`,
@@ -23,7 +22,7 @@ export const Hero = ({ title, align = 'center', type = 'other', date, readTime}:
   }
 
   return (
-    <section className="relative h-[73vh] " style={baseStyle} >
+    <section className="relative !h-[60vh]" style={baseStyle}>
        {/* Fixed Background */}
       <div className="fixed top-[130px] left-[4.5%] !right-[4%] w-[90%] h-[73vh] -z-10">
         <Image

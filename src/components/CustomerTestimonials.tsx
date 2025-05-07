@@ -38,18 +38,18 @@ export const Testimonials = () => {
   const slide = Object.fromEntries(Object.entries(testimonials))
 
   return (
-    <section className="mx-auto !-z-50 py-12 !mt-[-220px] !h-auto bg-white w-full">
-      <div className="w-fit !mx-auto flex items-center flex-col !pt-[270px] !p-11 bg-no-repeat" style={{backgroundImage: "url('/quotation.svg')", backgroundPosition: "0% 270px", backgroundSize: '30%'}}>
-        <div className="flex w-fit items-center !mb-[30px]">
-        <h2 className="text-2xl text-[#000000] font-semibold z-50 ">What Our Customers Say</h2>
-        <span className="rounded-full !bg-blue-500 !h-[1px] !p-[3px] !mt-3"></span>
+    <section className="mx-auto !-z-50 lg:!pb-12 !pt-12 !mt-[-220px] !h-auto bg-white w-full">
+      <div className="w-fit !mx-auto flex items-center flex-col !pt-[240px] xl:!pt-[270px] !pb-11 !px-4 sm:!px-11 bg-no-repeat" style={{backgroundImage: "url('/quotation.svg')", backgroundPosition: "0% 270px", backgroundSize: '30%'}}>
+        <div className="flex w-fit items-center !mb-2 lg:!mb-[30px]">
+        <h2 className="text-[20px] text-center md:text-left sm:text-2xl text-[#000000] font-semibold z-50 ">What Our Customers Say<span className="rounded-full !text-[5px] !bg-blue-500 !h-[1px] !px-[3px] !mt-3"></span></h2>
+        
         </div>
       {/* Carousel or testimonial cards */}
       <div key={currentActive}>
-        <p className="animate-slideIn text-[40px] text-[#333333]/[70%] !font-[100] max-w-[1150px] text-center !mb-[120px]">{slide.testimony}</p>
+        <p className="animate-slideIn text-[20px] lg:text-[40px] md:text-[30px] text-[#333333]/[70%] !font-[100] max-w-[1150px] text-center !mb-[30px] sm:!mb-[60px] lg:!mb-[120px]">{slide.testimony}</p>
 
-        <p className="!text-left self-start font-bold text-black animate-bottom">{slide.position}</p>
-        <p className="!text-left self-start text-[#333333]/[70%] animate-bottom">{slide.testifier}</p>
+        <p className="!text-center sm:!text-left self-start font-bold text-black animate-bottom">{slide.position}</p>
+        <p className="!text-center sm:!text-left self-start text-[#333333]/[70%] animate-bottom">{slide.testifier}</p>
 
         <div className="!w-full !h-[4px] border-b-3 border-gray-300 !mt-[40px]"></div>
       </div>

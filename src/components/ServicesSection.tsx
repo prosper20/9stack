@@ -35,28 +35,30 @@ export const ServicesSection = () => {
   // highlight key services
 
   return (
-    <section className="mx-auto !px-[5%] bg-white !pt-[40px] lg:!pt-[40px] xl:!pt-[130px]  py-12">
+    <section className="mx-auto !px-[5%] bg-white sm:!pt-[40px] lg:!pt-[40px] xl:!pt-[130px]">
       <div className="flex xl:hidden justify-center items-center !mb-28">
-        <OurServicesCircle className={"flex !w-[400px] !h-[400px]  md:!w-[500px] md:!h-[500px]"} />
+        <OurServicesCircle className={"flex !w-[75vw] !h-[75vw] sm:!w-[400px] sm:!h-[400px]  md:!w-[500px] md:!h-[500px]"} />
       </div>
       {/* Cards or icons of services */}
       <div className="flex flex-col relative xl:items-end !mt-[-30px]">
       {items.map((item, index) => {
         if(index % 2 !== 0){
-          return <div className="flex gap-4 xl:!ml-[40px] !mb-[108px] xl:w-[72%] !z-50 items-start" key={item.id}>
+          return <div className="flex gap-4 xl:!ml-[40px] !mb-[40px] xl:!mb-[108px] xl:w-[72%] !z-50 items-start" key={item.id}>
             <OurServicesCircle className={"w-[550px] h-[550px] !-z-50 xl:flex hidden absolute top-[200px] !mr-[60%] translate-x-[-65%] translate-y-[-30%]"} />
-          <Image width={90} height={90} src={item.image} alt={""}/>
-          <div className="w-[100%]">
-            <h1 className="text-[38px] text-black font-bold !mb-2">{item.name}<span className=" !text-[6px] !px-[3px] bg-blue-500 !ml-[1px] !mt-[64px] rounded-full"></span></h1>
-            <p className="text-[17px] text-gray-600 leading-[28px]">{item.details}</p>
+            <Image width={80} height={80} src={item.image} alt={""} priority className="md:flex hidden"/>
+            <Image width={45} height={45} src={item.image} alt={""} priority className="md:hidden !mt-4"/>
+            <div className="w-[100%]">
+            <h1 className="text-[20px] md:text-[38px] text-black font-bold !mb-2">{item.name}<span className="!text-[5.3px] lg:!text-[5px] !px-[3.5px] sm:!px-[3px] bg-blue-500 !ml-[2px] sm:!ml-[1px] !mt-[64px] rounded-full"></span></h1>
+            <p className="text-[16px] md:text-[17px] text-justify md:text-left text-gray-600 leading-[28px]">{item.details}</p>
           </div>
         </div>
         }
-        return <div className="flex gap-6 !mb-[108px] xl:w-[79%] !z-50 !items-start" key={item.id}>
-          <Image width={80} height={80} src={item.image} alt={""} priority />
+        return <div className="flex gap-2 md:gap-6 !mb-[40px] xl:!mb-[108px] xl:w-[79%] !z-[51] !items-start" key={item.id}>
+          <Image width={80} height={80} src={item.image} alt={""} priority className="md:flex hidden"/>
+          <Image width={45} height={45} src={item.image} alt={""} priority className="md:hidden !mt-4"/>
           <div className="xl:w-[75%]">
-            <h1 className="text-[38px] text-black font-bold !mb-2 ">{item.name}<span className=" !text-[6px] !px-[3px] bg-blue-500 !ml-[1px] !mt-[64px] rounded-full"></span></h1>
-            <p className="text-[17px] text-gray-600 leading-[28px]">{item.details}</p>
+            <h1 className="text-[20px] md:text-[38px] text-black font-bold !mb-2 ">{item.name}<span className="!text-[5.3px] lg:!text-[5px] !px-[3.5px] sm:!px-[3px] bg-blue-500 !ml-[2px] sm:!ml-[1px] !mt-[64px] rounded-full"></span></h1>
+            <p className="text-[16px] md:text-[17px] text-justify md:text-left text-gray-600 leading-[28px]">{item.details}</p>
           </div>
         </div>
       })}

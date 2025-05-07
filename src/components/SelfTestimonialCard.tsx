@@ -7,7 +7,7 @@ export const SelfTestimonialCard: React.FC = () => {
     // list practice/clone projects
 
     return (
-        <section className="bg-white mx-auto !px-[5%] xl:!px-[9%] !pt-24">
+        <section className="bg-white mx-auto !px-[5%] xl:!px-[9%] md:!pt-[50px] xl:!pt-24">
             {/* Grid of Info */}
             <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-7 !justify-around">
             <InfoCard Icon={Star}
