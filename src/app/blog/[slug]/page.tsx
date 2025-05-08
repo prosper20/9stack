@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { getMediumPost } from '@/lib/data/medium';
 import parse from 'html-react-parser';
 import { Hero } from '@/components/Hero';
+import { ContactForm } from '@/components/ContactForm';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -53,10 +54,11 @@ const estimateReadTime = () => {
 
   return (
     <>
-    <Hero title={post.title} align="left" type="blog" date={formattedDate} readTime={estimateReadTime()} />
+    <Hero title={`${post.title}.`} align="left" type="blog" date={formattedDate} readTime={estimateReadTime()} />
     <article className="max-w-3xl mx-auto px-4 pb-16">
       <div className="prose prose-invert max-w-none">{parse(post.content)}</div>
     </article>
+    <ContactForm />
     </>
     
   );

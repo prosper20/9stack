@@ -1,3 +1,4 @@
+import { ContactForm } from "@/components/ContactForm";
 import { Hero } from "@/components/Hero";
 import { ProjectsGrid } from "@/components/ProjectsGrid";
 
@@ -5,8 +6,9 @@ import { ProjectsGrid } from "@/components/ProjectsGrid";
 export default function ProjectsPage() {
   return (
     <>
-      <Hero title="Our works" align="left" />
+      <Hero title="Our works." align="left" />
       <ProjectsGrid />
+      <ContactForm />
     </>
   )
 }

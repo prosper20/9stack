@@ -19,12 +19,12 @@ export const Mission: React.FC<MissionProps> = ({button, className, props, isHom
   
 
   return (
-    <section className={`bg-white mx-auto ${isHomePage ? "!py-[70px] md:!py-[130px]" : "!py-[30px] md:!py-[50px]"}`}>
+    <section className={`bg-white flex justify-center mx-auto  ${isHomePage ? "!py-[70px] md:!py-[130px]" : "!py-[30px] md:!py-[50px]"}`}>
       <div className={`flex flex-col md:flex-row gap-4 md:gap-16 ${className}`}>
         <h1 style={props} className="md:!basis-[40%] max-w-[500px] text-[20px] md:text-[30px] text-black font-bold">{data[0]}</h1>
         <div className="md:!basis-[60%] text-black leading-[33px]">
         <p >{data[1]}</p>
-      {button && <Cta1 light link={"#contact"} text={"Let's talk"} className="!px-4 !py-1 !mt-[50px] hover:!text-white"></Cta1>}
+      {button && <Cta1 light link={"/why-us#contact"} text={"Let's talk"} className="!px-4 !py-1 !mt-[50px] hover:!text-white"></Cta1>}
         </div>
       </div>
 
