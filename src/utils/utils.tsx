@@ -13,13 +13,13 @@ export const statsClasses = (index: number) => {
   let classes = "";
                switch(index){
                 case 0: 
-                    classes = "!mb-2 xl:!mb-24 text-black font-bold text-[18px] md:text-3xl md:max-w-xl";
+                    classes = "!mb-2 xl:!mb-24 text-black font-bold text-[18px] md:text-3xl xl:max-w-[500px]";
                     break;
                 case 1: 
-                    classes = "font-bold !mb-2 text-black text-[18px] md:text-3xl md:max-w-xl";
+                    classes = "font-bold !mb-2 text-black text-[18px] md:text-3xl xl:max-w-[500px]";
                     break;
                 case 2:
-                    classes = "text-blue-500 font-bold text-[18px] md:text-3xl md:max-w-xl"
+                    classes = "text-blue-500 font-bold text-[18px] md:text-3xl xl:max-w-[500px]"
                     break;
                 default:
                     classes = ""

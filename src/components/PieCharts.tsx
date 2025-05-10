@@ -26,7 +26,7 @@ const COLORS = [ '#999999', '#0088FE'];
 
 const PieCharts: React.FC<Props> = ({width, className, outerRadius, height, label, labelName}) => {
     return <div className={className}>
-        <PieChart width={width} height={height! ?? width} className='w-[40%]'>
+        <PieChart width={width} height={height ?? width} className='w-[40%]'>
             <Pie
             data={data}
             cx={"50%"}

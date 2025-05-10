@@ -15,7 +15,7 @@ const data = [
 
 
 const Stats: React.FC = () => {
-    return <div className="flex flex-col xl:flex-row gap-5 items-center bg-white !px-[5%] !pt-12 !pb-36">
+    return <div className="flex flex-col xl:flex-row gap-20 items-center bg-white xl:!px-[9%] !px-[5%] !pt-12 !pb-36">
         <div className=''>
         <PieCharts width={700} className={'lg:block hidden'} outerRadius={200} labelName />
         <PieCharts label width={550} height={350} className={'lg:hidden'} outerRadius={115}  />
