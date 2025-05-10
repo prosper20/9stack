@@ -11,26 +11,27 @@ export const Footer = () => {
         <div className="flex w-full items-center flex-col-reverse !gap-9 md:gap-0 lg:flex-row justify-between">
         <div className="lg:flex hidden justify-between items-center gap-6">
           <h1 className="text-[22px] font-bold">9stack</h1>
-          <p>En</p>
         </div>
-        <div className="text-[22px] flex items-center justify-between gap-4">
-          <p >&copy; 9stack Media Group </p>
-          <p className="hidden lg:flex">Imprint</p>
+        <div className="text-[15px] md:text-[18px] flex items-center justify-between gap-4">
+          <p >&copy; 9stack Software Development Agency </p>
+          {/* <p className="hidden lg:flex">Imprint</p> */}
           <p className="hidden lg:flex"><Link href={""}>Privacy Policy</Link></p>
         </div>
         <div className="lg:hidden flex text-[22px] items-center justify-between gap-4">
-        <p>En</p>
-        <p>Imprint</p>
+        {/* <p>En</p>
+        <p>Imprint</p> */}
         <p><Link href={""}>Privacy Policy</Link></p>
 
         </div>
         <div className="flex justify-between gap-4">
           <FaInstagram size={45} className="!min-w-[40px] !h-auto border-2 border-blue-500 rounded-full !p-2"/>
           <FaLinkedin size={45} className="!min-w-[40px] !h-auto border-2 border-blue-500 rounded-full !p-2"/>
+          <Link href='https://facebook.com/9stackco' target="_blank">
           <FaFacebook size={45} className="!min-w-[40px] !h-auto border-2 border-blue-500 rounded-full !p-2"/>
+          </Link>
           <FaTwitter size={45} className="!min-w-[40px] !h-auto border-2 border-blue-500 rounded-full !p-2"/>
         </div>
-        <p className="text-[18px] lg:hidden">Relentless focus on the people behind the products.</p>
+        <p className="text-[18px] lg:hidden">The Bottom is too crowded, so aim for the sky.</p>
         </div>
         </div>
         {/* <p>&copy; {new Date().getFullYear()} 9stack. All rights reserved.</p> */}
