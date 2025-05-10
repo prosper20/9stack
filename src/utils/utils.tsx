@@ -8,3 +8,25 @@ export const highlightLastChar = (text: string) => {
     </>
   );
 };
+
+export const statsClasses = (index: number) => {
+  let classes = "";
+               switch(index){
+                case 0: 
+                    classes = "!mb-2 xl:!mb-24 text-black font-bold text-[18px] md:text-3xl md:max-w-xl";
+                    break;
+                case 1: 
+                    classes = "font-bold !mb-2 text-black text-[18px] md:text-3xl md:max-w-xl";
+                    break;
+                case 2:
+                    classes = "text-blue-500 font-bold text-[18px] md:text-3xl md:max-w-xl"
+                    break;
+                default:
+                    classes = ""
+               }
+    return classes;
+}
+
+export const decoratedFullstop = (className: string): React.ReactNode => {
+  return <span className={`rounded-full bg-blue-500 ${className}`}></span>
+}
