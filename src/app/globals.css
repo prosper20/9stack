@@ -169,3 +169,8 @@ body {
   outline: none !important;
   /* border: none !important; */
 }
+
+.recharts-pie:focus {
+  outline: none !important;
+  /* border: none !important; */
+}
