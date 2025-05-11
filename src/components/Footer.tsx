@@ -22,13 +22,13 @@ export const Footer = () => {
             <div className="text-[15px] md:text-[18px] flex items-center justify-between gap-4">
               <p>
                 &copy; 9stack Agency |{" "}
-                <Link className="lg:hidden" href={""}>
+                <Link className="lg:hidden" href={"/privacy-policy"}>
                   Privacy Policy
                 </Link>
               </p>
               {/* <p className="hidden lg:flex">Imprint</p> */}
               <p className="hidden text-[15px] md:text-[18px] lg:flex">
-                <Link href={""}>Privacy Policy</Link>
+                <Link href={"/privacy-policy"}>Privacy Policy</Link>
               </p>
             </div>
             <div className="lg:hidden flex text-[22px] items-center justify-between gap-4">
