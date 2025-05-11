@@ -6,12 +6,24 @@ type Testimonial = {
   testimony: string,
   testifier: string,
   position: string
+  company: string;
 }
 
 const testimonial: Testimonial[] = [
-  {testimony: "The knowledge and skill that they have is most impressive and should be experienced by all!", testifier: "Ahmed Umba", position: 'Project Manager'}, 
-  {testimony: "I literally experienced their excellence in the area of helping companies stand out", testifier: "Jones Pascal", position: 'Managing Director'}
-]
+  {
+    testimony: "They truly delivered on their promise, the skill level is top-notch.",
+    testifier: "Prince O. John",
+    position: "COO",
+    company: "Olclare Homes"
+  },
+  {
+    testimony: "One of the most professional teams I've worked with. The experience was seamless and impressive.",
+    testifier: "Philip Bobzom",
+    position: "IT Manager",
+    company: "Olclare Homes"
+  }
+];
+
 
 export const Testimonials = () => {
   // fetch or define testimonials
@@ -48,7 +60,7 @@ export const Testimonials = () => {
       <div key={currentActive}>
         <p className="animate-slideIn text-[20px] lg:text-[40px] md:text-[30px] text-[#333333]/[70%] !font-[100] max-w-[1150px] text-center !mb-[30px] sm:!mb-[60px] lg:!mb-[120px]">{slide.testimony}</p>
 
-        <p className="!text-center sm:!text-left self-start font-bold text-black animate-bottom">{slide.position}</p>
+        <p className="!text-center sm:!text-left self-start font-bold text-black animate-bottom">{slide.position} - {slide.company}</p>
         <p className="!text-center sm:!text-left self-start text-[#333333]/[70%] animate-bottom">{slide.testifier}</p>
 
         <div className="!w-full !h-[4px] border-b-3 border-gray-300 !mt-[40px]"></div>

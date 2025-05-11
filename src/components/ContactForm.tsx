@@ -17,7 +17,7 @@ export const ContactForm: FC<ContactFormProps> = ({
       className={`bg-[#111111] text-white !px-[5%] pb-7 pt-5 md:pb-24 md:pt-30 lg:pt-34"
       }`}
     >
-      <div className=" w-[100%] flex flex-col lg:flex-row justify-between !items-center md:items-start gap-2 md:gap-12">
+      <div className=" w-[100%] flex flex-col lg:flex-row justify-center !items-center md:items-start gap-2 md:gap-12">
         {/* Left: Headline + BG graphic */}
         <div className="relative w-full lg:w-[60%] h-[200px] lg:h-[350px]">
           <Image
@@ -65,7 +65,7 @@ export const ContactForm: FC<ContactFormProps> = ({
           </form>
 
           {/* Contact info */}
-          <div className="mt-12 flex flex-col lg:flex-row items-center justify-start gap-8 text-sm">
+          <div className="mt-12 flex justify-center items-center md:justify-start gap-8 text-sm">
             <div className="flex flex-col md:flex-row items-center gap-2">
               <span className="font-semibold">Prefer e-mail?</span>
               <a

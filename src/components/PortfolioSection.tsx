@@ -51,8 +51,8 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
 
               <div key={second.slug} className="w-full flex flex-col justify-end gap-4">
                 <div className="flex items-center gap-3">
-                  <Image src={second.logo} alt={`${second.slug} logo`} width={37} height={37}/>
-                  <p className="text-lg font-medium">{second.slug}</p>
+                  <Image src={second.logo} alt={`${second.slug} logo`} width={150} height={150}/>
+                  {/* <p className="text-lg font-medium">{second.slug}</p> */}
                 </div>
                 <Link href={`/projects/${second.slug}`}>
                 <div className='relative w-fit group'>
@@ -74,8 +74,8 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
             rows.push([
               <div key={first.slug} className="w-full md:w-full flex flex-col gap-4">
                 <div className="flex items-center gap-3">
-                  <Image src={first.logo} alt={`${first.slug} logo`} width={37} height={37}/>
-                  <p className="text-lg font-medium">{first.slug}</p>
+                  <Image src={first.logo} alt={`${first.slug} logo`} width={150} height={150}/>
+                  {/* <p className="text-lg font-medium">{first.slug}</p> */}
                 </div>
                 <Link href={`/projects/${first.slug}`}>
                 <div className='relative md:w-[48%] group'>

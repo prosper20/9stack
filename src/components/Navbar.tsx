@@ -1,6 +1,7 @@
 'use client'
 
 import Link from "next/link";
+// import Image from "next/image";
 import { useState } from "react";
 import { Cta1 } from "./CallToAction";
 import { Menu, X } from "lucide-react";
@@ -16,7 +17,7 @@ export const Navbar = () => {
       <div className=" w-[100%] flex !px-[5%] md:h-[47px] justify-between items-center py-4 !z-[9999]">
       <Link href="/" className="z-50 inline-flex items-baseline gap-[2px]">
         <img
-          src={isOpen ? "/SVG/9STACK-05.SVG" : "/SVG/9STACK-06.SVG"}
+          src={isOpen ? "/logo-black.svg" : "/logo-white.svg"}
           alt="9Stack Logo"
           className="h-8 w-auto"
         />

@@ -9,6 +9,26 @@ export const highlightLastChar = (text: string) => {
   );
 };
 
+export const highlightFirstAndLastChar = (text: string) => {
+  if (text.length === 0) return null;
+  if (text.length === 1) {
+    return <span className="text-blue-500">{text}</span>;
+  }
+
+  const first = text[0];
+  const middle = text.slice(1, -1);
+  const last = text.slice(-1);
+
+  return (
+    <>
+      <span className="text-blue-500">{first}</span>
+      {middle}
+      <span className="text-blue-500">{last}</span>
+    </>
+  );
+};
+
+
 export const statsClasses = (index: number) => {
   let classes = "";
                switch(index){
