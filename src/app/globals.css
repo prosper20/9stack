@@ -174,3 +174,15 @@ body {
   outline: none !important;
   /* border: none !important; */
 }
+
+@media (max-width: 840px){
+  .privacy-width{
+    width:100%;
+  }
+}
+
+@media (min-width: 1500px){
+  .privacy-width{
+    width:100%;
+  }
+}
