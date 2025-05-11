@@ -14,7 +14,15 @@ export const Navbar = () => {
 <header className="mx-auto w-full md:h-[134px] !py-3 md:!py-0  fixed top-0 left-0 bg-background/10 before:absolute before:inset-0 before:bg-gradient-to-b before:from-black/90 before:to-transparent before:content-[''] place-content-center !z-[9999]">
 <div className="!z-[9999]" style={{backgroundColor: 'rgba(0,0,0,0.01)'}}></div>
       <div className=" w-[100%] flex !px-[5%] md:h-[47px] justify-between items-center py-4 !z-[9999]">
-        <Link className={`z-50 text-xl font-bold ${isOpen ? 'text-[#131415]': 'text-white'}`} href="/">9Stack</Link>
+      <Link href="/" className="z-50 inline-flex items-baseline gap-[2px]">
+        <img
+          src={isOpen ? "/SVG/9STACK-05.SVG" : "/SVG/9STACK-06.SVG"}
+          alt="9Stack Logo"
+          className="h-8 w-auto"
+        />
+        <span className="inline-block bg-blue-500 rounded-full w-[6px] h-[6px]"></span>
+      </Link>
+
                 <button
           className={`md:hidden z-50 ${isOpen ? 'text-[#131415]': 'text-white'}`}
           onClick={() => setIsOpen(!isOpen)}
@@ -25,7 +33,7 @@ export const Navbar = () => {
           <Link href="/services" className="font-bold">Services</Link>
           <Link href="/why-us" className="font-bold">Why Us</Link>
           <Link href="/projects" className="font-bold">Projects</Link>
-          <Link href="/blog" className="font-bold">blogs<span className="rounded-[9999px] !px-[8px] !py-[3px] !ml-[5px] bg-blue-500 ">2</span></Link>
+          <Link href="/blog" className="font-bold">Blog<span className="rounded-[9999px] !px-[8px] !py-[3px] !ml-[5px] bg-blue-500 ">2</span></Link>
           <Cta1 link={"#contact"} text={"Lets Talk"} className={"!px-3 !py-2 "}></Cta1>
         </nav>
 
@@ -41,8 +49,10 @@ export const Navbar = () => {
                 <Link href="/services" onClick={() => setIsOpen(false)}>Services</Link>
                 <Link href="/why-us" onClick={() => setIsOpen(false)}>Why Us</Link>
                 <Link href="/projects" onClick={() => setIsOpen(false)}>Projects</Link>
-                <Link href="/blog" onClick={() => setIsOpen(false)} className="flex items-center gap-2">
-                  Blogs <span className="bg-blue-500 text-white text-sm rounded-full px-2 py-1">2</span>
+                <Link href="/blog" onClick={() => setIsOpen(false)} className="flex items-center gap-1">
+                  Blog <span className="bg-blue-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
+    2
+  </span>
                 </Link>
               </nav>
               <div className="mt-10 flex flex-col gap-4 text-sm text-[#1c1d1e]">

@@ -2,6 +2,7 @@
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { projects } from '@/lib/data/projects';
+import { ContactForm } from '@/components/ContactForm';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -35,14 +36,21 @@ const ProjectDetailPage = async ({ params }: PageProps) => {
   if (!project) return notFound();
 
   return (
+    <>
     <div className="max-w-5xl mx-auto md:pt-12">
       {/* Image */}
-      <div className="w-full relative aspect-[4/3] md:aspect-[16/7] mb-8 overflow-hidden">
+      <div className="w-full relative aspect-[4/3] md:aspect-[16/9] mb-8 mt-[6rem] overflow-hidden">
         <Image
           src={project.image}
           alt={project.slug}
           fill
-          className="object-cover"
+          className="object-cover md:hidden"
+        />
+        <Image
+          src={project.largeImage}
+          alt={project.slug}
+          fill
+          className="object-cover hidden md:block"
         />
       </div>
 
@@ -83,6 +91,8 @@ const ProjectDetailPage = async ({ params }: PageProps) => {
         </div>
       )}
     </div>
+    <ContactForm />
+    </>
   );
 };
 

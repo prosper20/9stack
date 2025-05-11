@@ -30,9 +30,9 @@ export const PortfolioSection: React.FC<Props> = ({projectsCompleted = projects}
             // Even row index = small left, big right
             rows.push([
               <div key={first.slug} className="w-full h-auto flex flex-col justify-start gap-4 !mt-11">
-                <div className="flex items-center gap-3">
-                  <Image src={first.logo} alt={`${first.slug} logo`} width={37} height={37}/>
-                  <p className="text-lg font-medium">{first.slug}</p>
+                <div className="flex items-center gap-1">
+                  <Image src={first.logo} alt={`${first.slug} logo`} width={150} height={150} />
+                  {/* <p className="text-3xl font-medium">{first.slug}</p> */}
                 </div>
                 <Link href={`/projects/${first.slug}`}>
                 <div className='relative w-fit group'>

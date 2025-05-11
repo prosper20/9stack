@@ -10,17 +10,24 @@ export const Footer = () => {
         <div className="flex w-full justify-between !pb-14">
         <div className="flex w-full items-center flex-col-reverse !gap-9 md:gap-0 lg:flex-row justify-between">
         <div className="lg:flex hidden justify-between items-center gap-6">
-          <h1 className="text-[22px] font-bold">9stack</h1>
+          <Link href="/" className="z-50 inline-flex items-baseline gap-[2px]">
+        <img
+          src={"/SVG/9STACK-06.SVG"}
+          alt="9Stack Logo"
+          className="h-8 w-auto"
+        />
+        <span className="inline-block bg-blue-500 rounded-full w-[6px] h-[6px]"></span>
+      </Link>
         </div>
         <div className="text-[15px] md:text-[18px] flex items-center justify-between gap-4">
           <p >&copy; 9stack Software Development Agency </p>
           {/* <p className="hidden lg:flex">Imprint</p> */}
-          <p className="hidden lg:flex"><Link href={""}>Privacy Policy</Link></p>
+          <p className="hidden text-[15px] md:text-[18px] lg:flex"><Link href={""}>Privacy Policy</Link></p>
         </div>
         <div className="lg:hidden flex text-[22px] items-center justify-between gap-4">
         {/* <p>En</p>
         <p>Imprint</p> */}
-        <p><Link href={""}>Privacy Policy</Link></p>
+        <p className="text-[15px] md:text-[18px]"><Link href={""}>Privacy Policy</Link></p>
 
         </div>
         <div className="flex justify-between gap-4">

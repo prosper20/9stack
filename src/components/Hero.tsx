@@ -24,7 +24,7 @@ export const Hero = ({ title, align = 'center', type = 'other', date, readTime}:
     }),
   }
   return (
-    <section className="relative !h-[60vh]" style={baseStyle}>
+    <section className="relative !h-[45vh] md:!h-[60vh]" style={baseStyle}>
        {/* Fixed Background */}
       <div className="fixed top-[130px] left-[4.5%] !right-[4%] w-[90%] h-[73vh] -z-10">
         <Image
