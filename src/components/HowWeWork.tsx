@@ -45,7 +45,7 @@ const HowWeWork: React.FC<Props> = ({ data = coreValuesData }) => {
       <div className="w-full max-w-4xl flex flex-col items-center">
         {data.map((item) => (
           <div key={item.id} className="relative mb-5 md:mb-10">
-            <h1 className="relative left-[-60px] top-0 text-[108px] font-extrabold text-[#f5f5f5] leading-none">
+            <h1 className="relative md:left-[-60px] top-5 md:top-0 text-[80px] md:text-[108px] font-extrabold text-[#f5f5f5] leading-none">
               {item.number}
             </h1>
             <h1 className="absolute top-[60px] left-0 text-[22px] sm:text-[3xl] font-bold text-[#131415]">
