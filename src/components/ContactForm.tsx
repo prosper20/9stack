@@ -14,10 +14,10 @@ export const ContactForm: FC<ContactFormProps> = ({
 
   return (
     <section id="contact"
-      className={`bg-[#111111] text-white px-6 md:px-[8%] pb-7 pt-5 md:pb-24 md:pt-30 lg:pt-34"
+      className={`bg-[#111111] text-white !px-[5%] pb-7 pt-5 md:pb-24 md:pt-30 lg:pt-34"
       }`}
     >
-      <div className="max-w-screen-xl mx-auto flex flex-col lg:flex-row justify-between items-start gap-2 md:gap-12">
+      <div className=" w-[100%] flex flex-col lg:flex-row justify-between !items-center md:items-start gap-2 md:gap-12">
         {/* Left: Headline + BG graphic */}
         <div className="relative w-full lg:w-[60%] h-[200px] lg:h-[350px]">
           <Image
@@ -27,9 +27,11 @@ export const ContactForm: FC<ContactFormProps> = ({
             priority
             className="object-contain"
           />
-          <h1 className="absolute top-[20%] left-0 text-2xl lg:text-[46px] font-bold max-w-[560px] pr-12">
+          <div className="flex justify-center lg:block">
+          <h1 className="absolute top-[20%] lg:left-[30%] text-2xl lg:text-[46px] font-bold max-w-[560px] pr-12">
             {highlightLastChar(title)}
           </h1>
+          </div>
         </div>
 
         {/* Right: Form */}
@@ -38,7 +40,7 @@ export const ContactForm: FC<ContactFormProps> = ({
             action="mailto:kelperanu@gmail.com"
             method="POST"
             encType="text/plain"
-            className="flex flex-col"
+            className="flex flex-col w-full"
           >
             <p className="text-lg font-bold mb-4">
               {highlightLastChar(subtitle)}

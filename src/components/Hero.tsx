@@ -15,13 +15,14 @@ export const Hero = ({ title, align = 'center', type = 'other', date, readTime}:
     color: 'white',
     margin: '10rem 1.5rem 2rem 1.5rem',
    
-    ...(title === 'Our Services' && {
+    ...(title === 'Our Services.' && {
       backgroundImage: `url(/images/services-hero.png)`,
       backgroundSize: 'cover',
       backgroundPosition: 'center',
+      margin: '0',
+      padding: '320px 0'
     }),
   }
-
   return (
     <section className="relative !h-[60vh]" style={baseStyle}>
        {/* Fixed Background */}

@@ -164,3 +164,13 @@ body {
 .prose img[width="1"][height="1"] {
   display: none;
 }
+
+.recharts-sector:focus {
+  outline: none !important;
+  /* border: none !important; */
+}
+
+.recharts-pie:focus {
+  outline: none !important;
+  /* border: none !important; */
+}
