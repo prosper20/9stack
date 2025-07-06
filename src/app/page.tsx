@@ -11,7 +11,7 @@ import { ServicesSection } from "@/components/ServicesSection";
 export default function HomePage() {
   return (
     <>
-      <Hero title="We build premium websites that make your brand stand out." align="left" />
+      <Hero title="We build premium software that make your brand stand out." align="left" />
       <PortfolioSection />
       <Testimonials />
       <ServicesSection />

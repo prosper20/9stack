@@ -28,13 +28,13 @@ export const metadata: Metadata = {
   description:
     'We build elegant, high-performance websites for premium brands and discerning clients. At 9stack, we blend innovation, design, and precision to deliver a digital experience worthy of distinction.',
    
-  metadataBase: new URL('https://9stack.co'),
+  metadataBase: new URL('https://www.9stack.co'),
 
   openGraph: {
     title: '9stack | Software Development Agency',
     description:
       'We build elegant, high-performance websites for premium brands and discerning clients. At 9stack, we blend innovation, design, and precision to deliver a digital experience worthy of distinction.',
-    url: 'https://9stack.co',
+    url: 'https://www.9stack.co',
     siteName: '9stack',
     locale: 'en_US',
     type: 'website',

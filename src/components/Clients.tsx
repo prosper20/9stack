@@ -16,16 +16,16 @@ const clientsHardcoded: Clients[] = [
     name: "Olclare", 
     logo: "/client-olclare.png",
   },
-  // {
-  //   id:"2",
-  //   name: "Stadt Wien", 
-  //   logo: "/Stadt Wien Logo.svg",
-  // },
-  // {
-  //   id:"3",
-  //   name: "Swiss Post", 
-  //   logo: "/Swiss Post Logo.svg",
-  // },
+  {
+    id:"2",
+    name: "Fandynice", 
+    logo: "/client-fandynice.png",
+  },
+  {
+    id:"3",
+    name: "Ecomorph", 
+    logo: "/cleint-ecomorph.png",
+  },
   // {
   //   id:"4",
   //   name: "Ista", 

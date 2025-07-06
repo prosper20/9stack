@@ -5,21 +5,20 @@
     {
       title: "A. General",
       paragraphs: [
-        `Based on our business connection, we receive personal-related data from you. This data is processed – if it is necessary for the provision of our services or for the fulfillment of legal and regulatory obligations – together with personal data that we obtain from publicly available sources or data that are legitimately transmitted by third parties.`,
-        `We process the personal data in accordance with the data protection regulations. The legal basis for the processing is pivotal to fulfill a contract or to carry out pre-contractual measures (Art 6 (1) (b) GDPR), or to fulfill legal obligations to which we are subject (Art 6 (1) (c) GDPR).`,
-        `In addition, processing is completed by us or a third party due to legitimate interest. E.g. for the protection of employees and customers, for the further development of our company, of products and services in order to win back customers in order to prevent or combat fraud, and/or to prosecute or defend against legal claims (Art. 6 (1) (f) GDPR). If you have given us your consent, the processing takes place for the stated purposes (Article 6 (1) (a) GDPR). You can revoke your consent at any time without affecting the legality of the processing, carried out on the basis of the consent until the revocation. The revocation can be submitted by e-mail to gdpr@9y.co.`,
+        `Based on our business relationship, we receive personal data from you. This data is processed when necessary for providing our services or fulfilling legal obligations. We may also combine it with information obtained from public sources or third parties who lawfully share such data with us.`,
+        `We process all personal data in accordance with data protection regulations. The legal basis for processing includes fulfilling contracts or pre-contractual measures under Article 6(1)(b) of GDPR and NDPR, as well as complying with legal requirements under Article 6(1)(c). Where no contractual or legal obligation exists, we may process data based on legitimate interests under Article 6(1)(f), such as fraud prevention, business development, or protecting our legal rights.`,
       ],
     },
     {
       title: "B. Storage of IP addresses",
       paragraphs: [
-        `When you visit our website, data is stored on our servers for backup purposes (such as IP address, call time and visited pages). We process this data for data security reasons and to ensure the stability and reliability of our system.`,
+        `When you visit our website, we automatically store certain information including your IP address, access time, and pages visited on our servers for security purposes and to ensure system stability, retaining this data only as long as necessary for these objectives.`,
       ],
     },
     {
       title: "C. Cookies",
       paragraphs: [
-        `Our website uses so-called "cookies" which are text files that are stored on your computer. Cookies allow us to analyze the overall use of the website by the use of individuals. You can prevent the installation of cookies by setting your browser software accordingly. However, please be aware that if you do this, you may not be able to use the full functionality of this website.`,
+        `Our website uses cookies, which are small text files stored on your device that help analyze website usage; you can disable cookies through your browser settings, though this may limit some website functionality.`,
       ],
     },
   ];
@@ -31,7 +30,7 @@ export default function PrivacyPolicy() {
         <h1 className="text-[20px] md:text-4xl font-semibold text-center">Privacy Policy</h1>
 
         <p className="!mt-3 md:!mt-14 md:text-[25px]">
-          9Y Media Group GmbH (herein after referred to as “9Y Media“) takes data protection and protection of personal-related data very seriously. Therefore, we treat/process your data exclusively on the basis of the legal requirements (GDPR, TKG 2003). Below, we describe how we process your personal data, as a responsible data protection officer.
+        9Stack Software Development Agency (hereinafter referred to as “9Stack”) takes data protection and the privacy of personal data very seriously. We process your data exclusively in accordance with legal requirements, including the Nigeria Data Protection Regulation (NDPR 2019) and the General Data Protection Regulation (GDPR) where applicable. Below, we outline how we process your personal data as a responsible data controller.
         </p>
 
         {privacySections.map((section, idx) => (
